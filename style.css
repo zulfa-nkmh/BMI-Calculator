@@ -177,3 +177,23 @@ button:hover {
     font-size: 0.9em;
 }
 
+@media (max-width: 600px) {
+    .hero-section {
+        padding: 30px 20px;
+    }
+    .hero-section h1 {
+        font-size: 2em;
+    }
+    .hero-section p {
+        font-size: 1em;
+    }
+    .container {
+        padding: 20px;
+    }
+    h1 {
+        font-size: 1.8em;
+    }
+    .result {
+        font-size: 1.2em;
+    }
+}
